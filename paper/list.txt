@@ -1,5 +1,9 @@
 # paper
+
 (Cross-GPU BN)MegDet-A Large Mini-Batch Object Detector-1711.07240
+
+Rethinking Infrared Small Target Detection- A Foundation-Driven Efficient Paradigm2512.05511v2
+https://github.com/YuChuang1205/FDEP-Framework
 
 
 
